@@ -1,10 +1,4 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://designreadme.top/assets/356964f336434b6023a5345b.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://designreadme.top/assets/36ab0e0a5b0b6bf59c7ad1d3.svg" />
-    <img alt="Horizon Zero Dawn Cheats banner" src="https://designreadme.top/assets/36ab0e0a5b0b6bf59c7ad1d3.svg" width="100%" />
-  </picture>
-</p>
+
 
 <div align="center">
 
